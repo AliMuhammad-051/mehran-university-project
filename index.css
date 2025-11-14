@@ -1,0 +1,545 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+body {
+  background: #f5f6f8;
+  color: black;
+  line-height: 1.6;
+}
+
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+header {
+  background: #00366d;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.logo {
+    margin-right: 10px;
+    width: 100px;
+    height: 100px;
+    background-color: white;
+    border-radius: 50%;
+}
+
+.logo img { 
+    width: 100px;
+    height: 100px;
+}
+
+#logo-content {
+    margin-right: 100px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+
+nav ul li {
+  margin-left: 30px;
+}
+
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 5px 0;
+  transition: color .3s ease;
+}
+
+
+.hero {
+  background: url('img/campus-banner.jpg') center/cover no-repeat;
+  position: relative;
+  padding: 160px 0;
+  color: white;
+}
+
+
+.hero .overlay {
+  background: rgba(0,0,0,0.5);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+
+.hero h1 {
+  font-size: 2.8em;
+  margin-bottom: 15px;
+}
+
+
+.hero p {
+  font-size: 1.2em;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+.hero {
+    background-image: url(https://www.muet.edu.pk/sites/default/files/images/2025-01/70286847_153174289111255_262356359206417765_n.jpg);
+}
+
+
+.btn-group .btn {
+  display: inline-block;
+  margin-right: 15px;
+}
+
+
+.btn {
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background .3s ease, color .3s ease;
+}
+
+
+.btn-primary {
+  background: #ffcc00;
+  color: #003366;
+}
+
+
+.btn-primary:hover {
+  background:rgb(253, 226, 69);
+}
+
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+
+.btn-secondary:hover {
+  background: white;
+  color: #003366;
+}
+
+
+.highlights {
+  padding: 60px 0;
+}
+
+
+.highlights h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 40px;
+}
+
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 30px;
+}
+
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+
+.card h3 {
+  color: #003366;
+  margin: 20px;
+}
+
+
+.card p {
+  margin: 0 20px 20px;
+  font-size: .95em;
+}
+
+
+.link-btn {
+  display: inline-block;
+  margin: 0 20px 20px;
+  color: #003366;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+.link-btn:hover {
+  text-decoration: underline;
+}
+
+
+footer {
+  background: #003366;
+  color: white;
+  padding: 25px 0;
+}
+.footer-inner p {
+  text-align: center;
+  font-size: .95em;
+}
+
+
+@media (max-width: 900px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 0;
+  }
+
+
+  nav ul {
+    flex-wrap: wrap;
+    margin-top: 10px;
+  }
+
+
+  nav ul li {
+    margin: 8px 15px 0 0;
+  }
+
+
+  .hero h1 {
+    font-size: 2.2em;
+  }
+
+
+  .hero p {
+    font-size: 1em;
+  }
+
+
+  .btn {
+    padding: 10px 24px;
+  }
+
+
+}
+@media (max-width: 600px) {
+  .hero {
+    padding: 100px 0;
+  }
+
+
+  .hero h1 {
+    font-size: 1.9em;
+  }
+
+
+  nav ul li a {
+    font-size: 14px;
+  }
+}
+
+/* about */
+
+.about-hero {
+background-image: url(https://www.muet.edu.pk/sites/default/files/images/2024-12/muet-alumni-1_0.jpeg);
+}
+
+
+.about-section {
+  padding: 80px 0;
+}
+
+
+.about-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+
+.about-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+
+.about-text h2 {
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+
+.about-text p {
+  margin-bottom: 15px;
+  color: #555;
+}
+
+
+.about-text h3 {
+  color: #003366;
+  margin-top: 25px;
+}
+
+
+.about-text ul {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+
+.about-text ul li {
+  list-style-type: disc;
+  margin-bottom: 8px;
+}
+
+
+.about-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+.values-section {
+  background: #f0f3f7;
+  padding: 80px 0;
+  text-align: center;
+}
+
+
+.values-section h2 {
+  color: #003366;
+  margin-bottom: 40px;
+}
+
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+
+.value-card {
+  background: white;
+  border-radius: 10px;
+  padding: 30px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+
+.value-card h3 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+
+
+.value-card p {
+  color: #555;
+}
+
+
+@media (max-width: 768px) {
+  .about-content {
+    flex-direction: column;
+  }
+  .about-text, .about-image {
+    width: 100%;
+  }
+}
+
+
+
+/* DEPARTMENTS PAGE */
+.dept-hero {
+  background: url('https://www.app.com.pk/wp-content/uploads/2023/11/Mehran-University-of-Engineering-and-Technology-860x566-1.webp') center/cover no-repeat;
+}
+
+.departments-section {
+  padding: 80px 0;
+}
+.departments-section h2 {
+  color: #003366;
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2em;
+}
+.dept-grid-page {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+.dept-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.dept-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.dept-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.dept-card h3 {
+  color: #003366;
+  margin: 20px 20px 10px;
+}
+.dept-card p {
+  margin: 0 20px 20px;
+  font-size: 0.95em;
+  color: #555;
+}
+.dept-card .link-btn {
+  display: inline-block;
+  margin: 0 20px 20px;
+  color: #ffcc00;
+  text-decoration: none;
+  font-weight: 600;
+}
+.dept-card .link-btn:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .dept-card img {
+    height: 180px;
+  }
+}
+
+
+
+
+/* ADMISSIONS PAGE */
+.admissions-hero {
+  background: url('https://admission.com.pk/wp-content/uploads/2020/04/Mehren.jpg') center/cover no-repeat;
+}
+
+.admissions-info {
+  padding: 80px 0;
+}
+.admissions-info h2 {
+  color: #003366;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.admissions-info p {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  text-align: center;
+  color: #555;
+  line-height: 1.7;
+}
+.admission-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-bottom: 50px;
+}
+.step-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 30px 20px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.step-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.step-card h3 {
+  color: #003366;
+  margin-bottom: 15px;
+}
+.step-card p {
+  color: #555;
+}
+
+.admission-btn {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.admission-dates {
+  background: #f0f3f7;
+  padding: 80px 0;
+  text-align: center;
+}
+.admission-dates h2 {
+  color: #003366;
+  margin-bottom: 40px;
+}
+.dates-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+}
+.date-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.date-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+.date-card h3 {
+  color: #003366;
+  margin-bottom: 10px;
+}
+.date-card p {
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .admission-steps, .dates-grid {
+    grid-template-columns: 1fr;
+  }
+}
